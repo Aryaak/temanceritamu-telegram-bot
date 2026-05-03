@@ -1,13 +1,11 @@
 import asyncio
 import logging
 from aiogram import Bot, Dispatcher
-from aiogram.fsm.storage.redis import RedisStorage
 from aiogram.fsm.storage.memory import MemoryStorage
 from config import config
 from database.database import init_db
 from database.migrations import run_migrations
 from handlers import common, private_chat, group_chat, donate
-from redis.asyncio import Redis
 from utils.logger import setup_logging, info_logger, error_logger, event_logger
 
 # Initialize Logging
@@ -21,10 +19,12 @@ async def main():
     # Initialize Storage for FSM
     if config.USE_REDIS:
         info_logger.info("Using RedisStorage for FSM")
+        from aiogram.fsm.storage.redis import RedisStorage
+        from redis.asyncio import Redis
         redis = Redis.from_url(config.REDIS_URL)
         storage = RedisStorage(redis)
     else:
-        info_logger.info("Using MemoryStorage for FSM")
+        info_logger.info("Using MemoryStorage for FSM (Redis disabled)")
         storage = MemoryStorage()
 
     # Initialize Bot and Dispatcher
