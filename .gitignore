@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Configuration
+.env
+.env.template (not this, but typically you keep the template)
+!.env.template
+
+# IDEs
+.vscode/
+.idea/
+
+# Database & Logs
+*.log
+*.sql
+*.db

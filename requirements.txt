@@ -1,0 +1,8 @@
+aiogram==3.10.0
+pydantic-settings==2.3.4
+python-dotenv==1.0.1
+sqlalchemy==2.0.31
+mysql-connector-python==8.4.0
+aiomysql==0.2.0
+redis==5.0.7
+asyncio==3.4.3
