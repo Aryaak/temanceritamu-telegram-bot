@@ -9,6 +9,7 @@ class Settings(BaseSettings):
     DB_PASSWORD: str
     DB_NAME: str
     REDIS_URL: str
+    USE_REDIS: bool = True
     ADMIN_ID: int
     ENABLE_MATCH_COOLDOWN: bool = True
 
