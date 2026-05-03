@@ -12,15 +12,15 @@ ADJECTIVES = [
     "Hamster", "Marmut", "Tikus",
     # Reptil
     "Tokek", "Biawak", "Buaya", "Komodo", "Iguana", "Bunglon", "Kadal",
-    "Kura-kura", "Penyu", "Ular", "Kobra", "Boa", "Piton", "Gecko",
+    "Kura", "Penyu", "Ular", "Kobra", "Boa", "Piton", "Gecko",
     # Burung
     "Elang", "Rajawali", "Kakaktua", "Merak", "Flamingo", "Bangau", "Kuntul", "Cendrawasih",
     "Merpati", "Kenari", "Jalak", "Kutilang", "Nuri", "Beo", "Kasuari", "Pelikan", "Toucan",
     # Laut
-    "Hiu", "Paus", "Lumba-lumba", "Gurita", "Cumi", "Udang", "Kepiting", "Clownfish", "Piranha",
-    "Ubur-ubur", "Bintang Laut", "Belut", "Kuda Laut", "Kerang", "Rajungan",
+    "Hiu", "Paus", "Lumba", "Gurita", "Cumi", "Udang", "Kepiting", "Clownfish", "Piranha",
+    "Ubur", "Bintang Laut", "Belut", "Kuda Laut", "Kerang", "Rajungan",
     # Serangga
-    "Semut", "Lebah", "Kupu-kupu", "Kumbang", "Capung", "Belalang", "Jangkrik", "Ulat",
+    "Semut", "Lebah", "Kupu", "Kumbang", "Capung", "Belalang", "Jangkrik", "Ulat",
     # Hewan endemik
     "Anoa", "Babirusa", "Tarsius", "Binturong",
     # Hewan luar negeri
